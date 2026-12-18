@@ -18,7 +18,7 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit}button,a{-
   animation:hero-slideshow 15s infinite
 }
 .photo-one{
-  background-image:url('images/team6.jpg');
+  background-image:url('images/team6.png');
   background-position:center 60%; /* опустити фото нижче */
   animation-delay:0s
 }
